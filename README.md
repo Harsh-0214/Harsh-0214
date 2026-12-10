@@ -2,11 +2,11 @@
 
 ## 💫 About Me
 
-Software engineer based in Toronto, Ontario. B.Eng. in Software Engineering from Ontario Tech University (2026), with a year of experience building Python backend and automation tools at CBC-Radio Canada, and full-stack, cloud-deployed projects using Next.js, FastAPI, PostgreSQL and Docker. Co-founder of [Strive Web Design](https://www.striveweb.ca/). Open to software engineering roles in Canada and the US.
+Software engineer based in Toronto, Ontario. B.Eng. in Software Engineering from Ontario Tech University (2026), with a year of experience building Python backend and automation tools at CBC-Radio Canada, and full-stack, cloud-deployed projects using Next.js, FastAPI, PostgreSQL and Docker. Co-founder of [Strive Web Design](https://www.striveweb.ca/). I'm highly motivated to keep gaining industry experience, and I approach every project with enthusiasm and a desire to learn. Open to software engineering roles in Canada and the US.
 
 ## 🌐 Socials
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/harshtamakuwala) [![Portfolio](https://img.shields.io/badge/Portfolio-000000?logo=vercel&logoColor=white)](https://harshtamakuwala.vercel.app) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:harshtamakuwala03@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/harshtamakuwala) [![Portfolio](https://img.shields.io/badge/Portfolio-000000?logo=vercel&logoColor=white)](https://harshtamakuwala.vercel.app) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:harshtamakuwala03@gmail.com) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/HarshTamakuwala_) [![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?logo=Twitter&logoColor=white)](https://twitter.com/YoungTamaku)
 
 ## 🚀 Featured Projects
 
@@ -41,4 +41,65 @@ Software engineer based in Toronto, Ontario. B.Eng. in Software Engineering from
 **Director of Web Operations, Ontario Tech Engineering Society** · 2023 – 2024 · Oshawa, ON
 - Led full-stack development of a student-facing platform (JavaScript, HTML5, CSS3) with cross-functional stakeholders.
 - Improved delivery speed 40% by introducing Agile/Scrum and structured Git code review.
-- Grew organic traffic 20% by optimizing
+- Grew organic traffic 20% by optimizing platform performance and monitoring.
+
+## 💻 Tech Stack
+
+<div align="center">
+
+### 🧠 Languages
+<img src="https://skillicons.dev/icons?i=python,java,js,ts,c,cpp,php,swift,powershell&theme=dark" />
+
+### 🎨 Frontend
+<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,bootstrap&theme=dark" />
+
+### ⚙️ Backend & APIs
+<img src="https://skillicons.dev/icons?i=fastapi,django,nodejs,express,spring,postman&theme=dark" />
+
+### 🗄️ Databases & Data
+<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite&theme=dark" /> <img src="https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white" /> <img src="https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white" />
+
+### ☁️ Cloud & DevOps
+<img src="https://skillicons.dev/icons?i=gcp,aws,docker,kubernetes,githubactions,jenkins,grafana,linux&theme=dark" />
+
+### 🤖 Automation & AI
+<img src="https://skillicons.dev/icons?i=ansible&theme=dark" />
+<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" />
+<img src="https://img.shields.io/badge/Anthropic_API-191919?style=for-the-badge&logo=anthropic&logoColor=white" />
+<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
+<img src="https://img.shields.io/badge/HubSpot-FF7A59?style=for-the-badge&logo=hubspot&logoColor=white" />
+
+### 🛠️ Tools & Practices
+<img src="https://skillicons.dev/icons?i=git,github,jira,vscode&theme=dark" />
+
+### 🎛️ Mobile, Hardware & Design
+<img src="https://skillicons.dev/icons?i=androidstudio,arduino,ps&theme=dark" /> <img src="https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white" />
+
+<sub>Also: NetBox · Cisco Catalyst Center API · GCP Pub/Sub · Dataflow · Agile (Scrum) · Data Structures & Algorithms · Code Review · JUnit · PyTest</sub>
+
+</div>
+
+## 🎓 Education & Certifications
+
+- **B.Eng. (Honours), Software Engineering**, Ontario Tech University · Graduated Apr 2026
+- Cisco Certified Network Associate (CCNA)
+- AWS Certified Cloud Practitioner
+- Intro to Machine Learning on AWS
+
+## 📊 GitHub Stats
+
+![](https://github-readme-stats.vercel.app/api?username=Harsh-0214&theme=algolia&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://github-readme-streak-stats.herokuapp.com/?user=Harsh-0214&theme=algolia&hide_border=false)<br/>
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=Harsh-0214&theme=algolia&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+
+## 🐦 Latest Tweet
+[![](https://gtce.itsvg.in/api?username=YoungTamaku)](https://github.com/VishwaGauravIn/github-twitter-card-embed)
+
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+
+### 🔝 Top Contributed Repo
+![](https://github-contributor-stats.vercel.app/api?username=Harsh-0214&limit=5&theme=tokyonight&combine_all_yearly_contributions=true)
+
+---
+[![](https://visitcount.itsvg.in/api?id=Harsh-0214&icon=5&color=12)](https://visitcount.itsvg.in)
