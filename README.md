@@ -8,23 +8,6 @@ Software engineer based in Toronto, Ontario. B.Eng. in Software Engineering from
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/harshtamakuwala) [![Portfolio](https://img.shields.io/badge/Portfolio-000000?logo=vercel&logoColor=white)](https://harshtamakuwala.vercel.app) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:harshtamakuwala03@gmail.com) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/HarshTamakuwala_) [![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?logo=Twitter&logoColor=white)](https://twitter.com/YoungTamaku)
 
-## 🚀 Featured Projects
-
-### [RepWise](https://repwise-rust.vercel.app/)
-`Next.js` `TypeScript` `FastAPI` `PostgreSQL` `Docker` `GCP` `Anthropic API`
-
-- Full-stack fitness tracker with a Next.js frontend and a FastAPI REST API on PostgreSQL, using versioned SQL migrations.
-- API containerized with Docker and deployed to Google Cloud Run, with a GitHub Actions pipeline that runs linting, type checks and PyTest on every PR.
-- JWT-based authentication and hashed passwords, with automated tests verifying each user can only access their own records.
-- Anthropic API integration for weekly training feedback. All progression logic lives in tested Python, and model responses are validated before users see them.
-
-### UEI Cloud Platform (Capstone)
-`Python` `FastAPI` `Next.js` `PostgreSQL` `Docker` `GCP`
-
-- Multi-tenant battery and solar telemetry platform that streams live Raspberry Pi readings to a dashboard, built on a FastAPI service with JWT auth, PostgreSQL and a Next.js frontend.
-- Edge algorithms in Python (adaptive current control, weighted risk score) that forecast battery health at 30/60/90 days and derate output at warning and critical risk levels.
-- Docker Compose deployment on a Google Cloud VM with Grafana monitoring dashboards.
-
 ## 💼 Experience
 
 **Co-Founder & Lead Engineer, [Strive Web Design](https://www.striveweb.ca/)** · Mar 2026 – Present · Remote
@@ -42,6 +25,29 @@ Software engineer based in Toronto, Ontario. B.Eng. in Software Engineering from
 - Led full-stack development of a student-facing platform (JavaScript, HTML5, CSS3) with cross-functional stakeholders.
 - Improved delivery speed 40% by introducing Agile/Scrum and structured Git code review.
 - Grew organic traffic 20% by optimizing platform performance and monitoring.
+
+## 📊 GitHub Stats
+
+![](https://github-readme-stats.vercel.app/api?username=Harsh-0214&theme=algolia&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://github-readme-streak-stats.herokuapp.com/?user=Harsh-0214&theme=algolia&hide_border=false)<br/>
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=Harsh-0214&theme=algolia&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+
+## 🚀 Featured Projects
+
+### [RepWise](https://repwise-rust.vercel.app/)
+`Next.js` `TypeScript` `FastAPI` `PostgreSQL` `Docker` `GCP` `Anthropic API`
+
+- Full-stack fitness tracker with a Next.js frontend and a FastAPI REST API on PostgreSQL, using versioned SQL migrations.
+- API containerized with Docker and deployed to Google Cloud Run, with a GitHub Actions pipeline that runs linting, type checks and PyTest on every PR.
+- JWT-based authentication and hashed passwords, with automated tests verifying each user can only access their own records.
+- Anthropic API integration for weekly training feedback. All progression logic lives in tested Python, and model responses are validated before users see them.
+
+### UEI Cloud Platform (Capstone)
+`Python` `FastAPI` `Next.js` `PostgreSQL` `Docker` `GCP`
+
+- Multi-tenant battery and solar telemetry platform that streams live Raspberry Pi readings to a dashboard, built on a FastAPI service with JWT auth, PostgreSQL and a Next.js frontend.
+- Edge algorithms in Python (adaptive current control, weighted risk score) that forecast battery health at 30/60/90 days and derate output at warning and critical risk levels.
+- Docker Compose deployment on a Google Cloud VM with Grafana monitoring dashboards.
 
 ## 💻 Tech Stack
 
@@ -85,15 +91,6 @@ Software engineer based in Toronto, Ontario. B.Eng. in Software Engineering from
 - Cisco Certified Network Associate (CCNA)
 - AWS Certified Cloud Practitioner
 - Intro to Machine Learning on AWS
-
-## 📊 GitHub Stats
-
-![](https://github-readme-stats.vercel.app/api?username=Harsh-0214&theme=algolia&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=Harsh-0214&theme=algolia&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Harsh-0214&theme=algolia&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-## 🐦 Latest Tweet
-[![](https://gtce.itsvg.in/api?username=YoungTamaku)](https://github.com/VishwaGauravIn/github-twitter-card-embed)
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
