@@ -1,26 +1,44 @@
-# 💫 About Me:
-As a Software Engineer, I am highly motivated to acquire practical training and gain industry experience. I am always seeking new opportunities to develop my abilities, and I approach each project with enthusiasm and a desire to learn.
+# Hi, I'm Harsh Tamakuwala 👋
 
+## 💫 About Me
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/HarshTamakuwala_) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/linkedin.com/in/harsh-tamakuwala-1392ba251) [![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?logo=Twitter&logoColor=white)](https://twitter.com/YoungTamaku) 
+Software engineer based in Toronto, Ontario. B.Eng. in Software Engineering from Ontario Tech University (2026), with a year of experience building Python backend and automation tools at CBC-Radio Canada, and full-stack, cloud-deployed projects using Next.js, FastAPI, PostgreSQL and Docker. Co-founder of [Strive Web Design](https://www.striveweb.ca/). Open to software engineering roles in Canada and the US.
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Swift](https://img.shields.io/badge/swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white) ![IOS](https://img.shields.io/badge/IOS-%2320232a.svg?style=for-the-badge&logo=apple&logoColor=white) ![ANDROID](https://img.shields.io/badge/android-%2320232a.svg?style=for-the-badge&logo=android&logoColor=%a4c639) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Bootstrap](https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Sever-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobephotoshop-%2331A8FF.svg?style=for-the-badge&logo=adobephotoshop&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Harsh-0214&theme=algolia&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=Harsh-0214&theme=algolia&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Harsh-0214&theme=algolia&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+## 🌐 Socials
 
-## 🐦 Latest Tweet
-[![](https://gtce.itsvg.in/api?username=YoungTamaku)](https://github.com/VishwaGauravIn/github-twitter-card-embed)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/harshtamakuwala) [![Portfolio](https://img.shields.io/badge/Portfolio-000000?logo=vercel&logoColor=white)](https://harshtamakuwala.vercel.app) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:harshtamakuwala03@gmail.com)
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+## 🚀 Featured Projects
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Harsh-0214&limit=5&theme=tokyonight&combine_all_yearly_contributions=true)
+### [RepWise](https://repwise-rust.vercel.app/)
+`Next.js` `TypeScript` `FastAPI` `PostgreSQL` `Docker` `GCP` `Anthropic API`
 
----
-[![](https://visitcount.itsvg.in/api?id=Harsh-0214&icon=5&color=12)](https://visitcount.itsvg.in)
+- Full-stack fitness tracker with a Next.js frontend and a FastAPI REST API on PostgreSQL, using versioned SQL migrations.
+- API containerized with Docker and deployed to Google Cloud Run, with a GitHub Actions pipeline that runs linting, type checks and PyTest on every PR.
+- JWT-based authentication and hashed passwords, with automated tests verifying each user can only access their own records.
+- Anthropic API integration for weekly training feedback. All progression logic lives in tested Python, and model responses are validated before users see them.
 
+### UEI Cloud Platform (Capstone)
+`Python` `FastAPI` `Next.js` `PostgreSQL` `Docker` `GCP`
+
+- Multi-tenant battery and solar telemetry platform that streams live Raspberry Pi readings to a dashboard, built on a FastAPI service with JWT auth, PostgreSQL and a Next.js frontend.
+- Edge algorithms in Python (adaptive current control, weighted risk score) that forecast battery health at 30/60/90 days and derate output at warning and critical risk levels.
+- Docker Compose deployment on a Google Cloud VM with Grafana monitoring dashboards.
+
+## 💼 Experience
+
+**Co-Founder & Lead Engineer, [Strive Web Design](https://www.striveweb.ca/)** · Mar 2026 – Present · Remote
+- Delivered 30+ client websites, including e-commerce stores, by building custom Next.js sites with REST APIs.
+- Owned each project end to end, from requirements and testing to Vercel deployment, as an alternative to no-code builders.
+- Expanded the agency's services to AI automation by building client workflows with n8n and HubSpot.
+
+**Software Engineer Intern, CBC-Radio Canada** · Sep 2024 – Aug 2025 · Toronto, ON
+- Cut manual configuration time 80% by automating Zero Touch Provisioning on WTI servers with Python and NetBox.
+- Automated end-to-end deployment of nearly 100 Cisco devices by building Python tooling on the Cisco Catalyst Center API.
+- Automated IP allocation and VLAN assignment by switch use case with a Python/Django NetBox plugin.
+- Tracked 1,000+ devices with automatic email notifications by building inventory automation in Google Apps Script.
+
+**Director of Web Operations, Ontario Tech Engineering Society** · 2023 – 2024 · Oshawa, ON
+- Led full-stack development of a student-facing platform (JavaScript, HTML5, CSS3) with cross-functional stakeholders.
+- Improved delivery speed 40% by introducing Agile/Scrum and structured Git code review.
+- Grew organic traffic 20% by optimizing
