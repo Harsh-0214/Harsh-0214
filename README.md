@@ -1,5 +1,5 @@
 # 💫 About Me:
-As an undergraduate student in Software Engineering, I am highly motivated to acquire practical training and gain industry experience. I am always seeking new opportunities to develop my abilities, and I approach each project with enthusiasm and a desire to learn.
+As a Software Engineer, I am highly motivated to acquire practical training and gain industry experience. I am always seeking new opportunities to develop my abilities, and I approach each project with enthusiasm and a desire to learn.
 
 
 ## 🌐 Socials:
